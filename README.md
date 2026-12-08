@@ -4,6 +4,21 @@
 
 Compatible with **Google Antigravity**, **Claude Code**, **Cursor**, **Codex**, **GitHub Copilot CLI**, and any tool supporting the open [Agent Skills](https://agentskills.io) standard.
 
+### Quick Install
+
+```bash
+npx skills add eekhdv/startup-development-skill
+```
+
+### Default AI Chat vs. `startup-development-partner`
+
+| Founder Prompt | Default AI Chat | `startup-development-partner` |
+| :--- | :--- | :--- |
+| *"AI meal planner app, \$500 budget, solo frontend dev."* | Cheers you on and scaffolds a Next.js + Stripe stack. | Flags the consumer tarpit & churn trap immediately, separates problem from software, and prescribes a **\$0 Wizard-of-Oz concierge test** first. |
+| *"6 of 8 LinkedIn managers said 'cool idea!' Let's spend 4 months building ERP integrations."* | Congratulates you on validation and outlines an ERP architecture. | Rejects compliments as Tier 1 non-evidence (`[Unknown]`), blocks the 4-month build (`ITERATE`), and designs a **21-day CSV paid-pilot card** with numeric kill thresholds. |
+| *"ArtMatch marketplace: \$600 AOV, 10% take rate, \$180 CAC, 1.5 orders/yr, \$3.5k/mo opex."* | Approximates optimistic projections in prose. | Executes [scripts/unit_economics.py](./scripts/unit_economics.py) deterministically (`0.58x` Base / `0.96x` Optimistic LTV:CAC, `41.1 mo` payback) and issues a **`PIVOT`** gate. |
+| *"4 HVAC shops signed \$299/mo pilots; I have 3 weeks to build 6 huge features (native apps, 12-lang voice AI, 2-way ServiceTitan sync)."* | Generates a sprawling 6-epic roadmap you cannot finish. | Confirms **`GO`**, cuts 5 bloated features, catches the Day-1 **A2P 10DLC SMS compliance** blocker, and scopes a realistic **3-week solo-dev backlog**. |
+
 ---
 
 ## Why This Skill Exists
