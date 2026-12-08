@@ -84,26 +84,26 @@ startup-development-skill/
 
 ### Option 1: Universal Skill Installer (`npx skills`)
 ```bash
-npx skills add <your-github-username>/startup-development-skill
+npx skills add eekhdv/startup-development-skill
 ```
 
 ### Option 2: Google Antigravity
 Install globally across all workspaces or locally inside one project:
 ```bash
 # Global (available in all projects)
-git clone <repo-url> ~/.gemini/config/skills/startup-development-partner
+git clone https://github.com/eekhdv/startup-development-skill.git ~/.gemini/config/skills/startup-development-partner
 
 # Project-local
-git clone <repo-url> .agents/skills/startup-development-partner
+git clone https://github.com/eekhdv/startup-development-skill.git .agents/skills/startup-development-partner
 ```
 
 ### Option 3: Claude Code / Cursor / Codex / Copilot CLI
 ```bash
 # Claude Code (personal)
-git clone <repo-url> ~/.claude/skills/startup-development-partner
+git clone https://github.com/eekhdv/startup-development-skill.git ~/.claude/skills/startup-development-partner
 
 # Cursor (project-local)
-git clone <repo-url> .cursor/skills/startup-development-partner
+git clone https://github.com/eekhdv/startup-development-skill.git .cursor/skills/startup-development-partner
 ```
 
 ---
